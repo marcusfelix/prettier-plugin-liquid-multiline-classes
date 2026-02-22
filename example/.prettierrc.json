@@ -1,0 +1,6 @@
+{
+  "plugins": ["../index.js"],
+  "semi": true,
+  "singleQuote": false,
+  "trailingComma": "all"
+}

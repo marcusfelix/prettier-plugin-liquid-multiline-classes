@@ -1,0 +1,22 @@
+{
+  "name": "prettier-plugin-liquid-multiline-classes",
+  "version": "1.0.0",
+  "description": "A Prettier plugin to format Shopify Liquid HTML classes with one class per line.",
+  "main": "index.js",
+  "keywords": [
+    "prettier",
+    "plugin",
+    "shopify",
+    "liquid",
+    "classes",
+    "tailwind"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "peerDependencies": {
+    "prettier": ">=3.0.0"
+  },
+  "dependencies": {
+    "@shopify/prettier-plugin-liquid": "^1.10.0"
+  }
+}

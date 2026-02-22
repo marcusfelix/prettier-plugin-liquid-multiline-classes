@@ -1,0 +1,16 @@
+<div class="header-main flex items-center justify-between px-4 py-2 border-b border-gray-200 bg-white">
+  <div class="logo-container flex items-center gap-2">
+    {{ shop.name }}
+  </div>
+  <nav class="navigation-menu hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+    <a href="/" class="hover:text-black transition-colors">Home</a>
+    <a href="/shop" class="hover:text-black transition-colors">Shop</a>
+  </nav>
+  <div class="cart-actions flex items-center gap-4">
+    {% if customer %}
+      <a href="/account" class="text-gray-500 hover:text-black">Account</a>
+    {% else %}
+      <a href="/login" class="text-gray-500 hover:text-black">Login</a>
+    {% endif %}
+  </div>
+</div>
